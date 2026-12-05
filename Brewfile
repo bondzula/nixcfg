@@ -10,7 +10,6 @@
 
 # Package managers / bootstrap
 brew "mas"
-brew "mise"
 
 # Shell and everyday CLI tools
 brew "atuin"
